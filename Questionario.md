@@ -2,5 +2,5 @@ Tcharam Questionario. Aqui vai uma descrição sobre como eu fiz a pesquisa, qua
 
 links para acesso:
 
-[Perguntas em PDF](files/QuestTudo.pdf "Project Presentation PDF")
+[Perguntas em PDF](https://github.com/luisascastro13/agora/blob/master/QuestTudo.pdf "Project Presentation PDF")
 * [Acesse às Perguntas em .PDF](https://github.com/luisascastro13/agora/blob/master/QuestTudo.pdf)
