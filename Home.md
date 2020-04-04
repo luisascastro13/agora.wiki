@@ -7,6 +7,6 @@ _**Ágora**_: Plataforma de Gerenciamento de Assembleias
 
 Links:  
 * [Diagrama Casos de Uso](https://github.com/luisascastro13/agora/wiki/Diagrama-Casos-de-Uso)
-* Tal_Coisa
+* [Perguntas do Questionário](https://github.com/luisascatro13/agora/wiki/Questionario/Perguntas)
 * Tal_Coisa
 * Tal_Coisa
