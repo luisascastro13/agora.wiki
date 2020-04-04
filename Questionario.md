@@ -1,0 +1,4 @@
+Tcharam Questionario. Aqui vai uma descrição sobre como eu fiz a pesquisa, quantas pessoas etc e os objetivos
+
+links para acesso:
+* [Perguntas](https://github.com/luisascastro13/agora/wiki/Perguntas)
