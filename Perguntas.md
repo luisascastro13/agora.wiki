@@ -1,0 +1,1 @@
+[Perguntas](https://github.com/luisascastro13/agora/wiki/Questionario/Perguntas)
