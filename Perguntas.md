@@ -1,1 +1,1 @@
-[Perguntas](https://github.com/luisascastro13/agora/wiki/Questionario/Perguntas)
+[Perguntas](https://github.com/luisascastro13/agora/Questionário sobre Reuniões_Tudo.pdf)
