@@ -1,1 +1,2 @@
-![](https://github.com/luisascastro13/agora/blob/master/DiagramaCDU%C3%81gora.png)
+![Diagrama Casos de Uso Completo](https://github.com/luisascastro13/agora/blob/master/DiagramaCDU%C3%81gora.png)
+![Diagrama Casos de Uso Simples](https://github.com/luisascastro13/agora/blob/master/CDUSimples.png)
