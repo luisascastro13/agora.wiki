@@ -8,5 +8,5 @@ _**Ágora**_: Plataforma de Gerenciamento de Assembleias
 Links:  
 * [Diagrama Casos de Uso](https://github.com/luisascastro13/agora/wiki/Diagrama-Casos-de-Uso)
 * [Questionário](https://github.com/luisascastro13/agora/wiki/Questionario)
-* [Fluxo de Eventos](https://github.com/luisascastro13/agora/wiki/FluxoEventos)
+* [Fluxo de Eventos](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos)
 * Tal_Coisa
