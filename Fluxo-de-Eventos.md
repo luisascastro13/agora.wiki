@@ -1,6 +1,7 @@
 # Índice
 1. [Acompanhar votação](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#acompanhar-vota%C3%A7%C3%A3o)
-
+2. [Acompanhar assembleia](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#2-acompanhar-assembleia)
+--------------------------
 ## 1. Acompanhar Votação
 * Resumo: Qualquer indivíduo que tenha acesso ao site consegue acompanhar uma votação, ou seja, ver gráficos durante a realização da mesma.
 * Tipo: Concreto
