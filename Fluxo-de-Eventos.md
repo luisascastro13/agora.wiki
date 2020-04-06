@@ -1,6 +1,6 @@
 # Índice
 
-1. [Acompanhar votação](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#acompanhar-vota%C3%A7%C3%A3o)
+1. [Acompanhar votação](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#1-acompanhar-vota%C3%A7%C3%A3o)
 2. [Acompanhar assembleia](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#2-acompanhar-assembleia)
 3. Enviar comentário
 4. Participar da votação
