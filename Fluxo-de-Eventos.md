@@ -1,23 +1,25 @@
 # Índice
 
-1. [Acompanhar votação](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#1-acompanhar-vota%C3%A7%C3%A3o)
-2. [Acompanhar assembleia](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#2-acompanhar-assembleia)
-3. Enviar comentário
-4. Participar da votação
-5. Criar Assembleia
-6. Criar Votação
-7. Criar Lista de Presença
-8. Cadastrar Local
-9. Criar Núcleo
-10. Criar anotação
+* [Acompanhar votação](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#1-acompanhar-vota%C3%A7%C3%A3o)
+* [Acompanhar assembleia](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#2-acompanhar-assembleia)
+* Enviar comentário
+* Participar da votação
+* Criar Assembleia
+* Criar Votação
+* Criar Lista de Presença
+* Cadastrar Local
+* Criar Núcleo
+* Criar anotação
+* Autenticar-se
 
-## 1. Acompanhar Votação
+
+## Acompanhar Votação
 * Resumo: Qualquer indivíduo que tenha acesso ao site consegue acompanhar uma votação, ou seja, ver gráficos durante a realização da mesma.
 * Tipo: Concreto
 * Ator: primário: Usuário não autenticado
 
 ### Fluxo Principal
-1. O usuário escolhe a opção "Acompanhe", clicando no botão com esse nome;
+1. Na tela inicial, o usuário escolhe a opção "Acompanhe", clicando no botão com esse nome;
 2. O sistema exibe uma tela com campos para código da assembleia ou votação;
 3. O usuário preenche os campos com os valores que possui;
 4. O sistema verifica o código e exibe um menu com as perguntas anteriores já realizadas e seus resultados, e no cabeçalho, a pergunta atual e os gráficos embaixo. Além dessas opções, ainda existe o botão de sair, que retorna à página inicial;
@@ -35,18 +37,38 @@
 1. O usuário inseriu o código errado no campo;
 2. O sistema exibe a mensagem 01 e retorna à tela de "Acompanhe".
 
-## 2. Acompanhar assembleia
 
-## 3. Enviar comentário
-## 4. Participar da votação
-## 5. Criar Assembleia
-## 6. Criar Votação
-## 7. Criar Lista de Presença
-## 8. Cadastrar Local
-## 9. Criar Núcleo
-## 10. Criar anotação
+## Acompanhar assembleia
 
+##  Enviar comentário
 
+## Participar da votação
+
+## Criar Assembleia
+
+## Criar Votação
+
+## Criar Lista de Presença
+
+## Cadastrar Local
+
+## Criar Núcleo
+
+## Criar anotação
+
+## Autenticar-se
+* Resumo: Conseguir acesso às funcionalidades de um ator com autenticação, seja fazendo _login_ ou cadastro.
+* Tipo: Concreto
+* Ator: primário: Usuário não autenticado
+
+### Fluxo Principal
+1. O usuário acessa a página inicial do sistema;
+2. O sistema exibe todas as funcionalidades previstas para um usuário sem autenticação, que são: Fazer _login_, Assembleias, Acompanhe e Saiba mais sobre o Ágora;
+3. O usuário clica na opção "Fazer _login_";
+4. O sistema exibe duas 
+### Fluxo Alternativo
+
+### Fluxo de Exceção
 
 
 
