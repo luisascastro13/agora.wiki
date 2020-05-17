@@ -1,0 +1,1 @@
+![Diagrama ER](https://github.com/luisascastro13/agora/blob/master/Banco/ERAgora.png)
