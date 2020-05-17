@@ -9,4 +9,4 @@ Links:
 * [Diagrama Casos de Uso](https://github.com/luisascastro13/agora/wiki/Diagrama-Casos-de-Uso)
 * [Questionário](https://github.com/luisascastro13/agora/wiki/Questionario)
 * [Fluxo de Eventos](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos)
-* [Diagrama ER]
+* [Diagrama ER](https://github.com/luisascastro13/agora/wiki/Diagrama-ER)
