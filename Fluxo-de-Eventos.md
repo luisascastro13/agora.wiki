@@ -57,14 +57,14 @@
 ## Criar anotação
 
 ## Autenticar-se
-* Resumo: Conseguir acesso às funcionalidades de um ator com autenticação, seja fazendo _login_ ou cadastro.
+* Resumo: Conseguir acesso às funcionalidades de um ator com autenticação através da efetivação de _login_.
 * Tipo: Concreto
 * Ator: primário: Usuário não autenticado
 
 ### Fluxo Principal
 1. O usuário acessa a página inicial do sistema;
-2. O sistema exibe todas as funcionalidades previstas para um usuário sem autenticação, que são: Fazer _login_, Assembleias, Acompanhe e Saiba mais sobre o Ágora;
-3. O usuário clica na opção "Fazer _login_";
+2. O sistema exibe todas as funcionalidades: Acompanhe, Acesse e Saiba mais;
+3. O usuário clica na opção "Acesse_";
 4. O sistema exibe na tela as opções de fazer _login_ ou se cadastrar;
 5. O usuário escolhe fazer _login_, preenchendo os campos disponíveis e apertando o botão para confirmar o _login_;
 6. O sistema autentica as credenciais e exibe a página inicial privada de um usuário.
