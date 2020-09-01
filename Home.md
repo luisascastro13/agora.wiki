@@ -10,3 +10,4 @@ Links:
 * [Questionário](https://github.com/luisascastro13/agora/wiki/Questionario)
 * [Fluxo de Eventos](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos)
 * [Diagrama ER](https://github.com/luisascastro13/agora/wiki/Diagrama-ER)
+* [Estruturas](https://github.com/luisascastro13/agora/wiki/Estruturas)
