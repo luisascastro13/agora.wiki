@@ -31,21 +31,6 @@
 <br>
 </details>
 
-
-
-<details>
-<summary>Enviar comentário</summary>
-<br>
-</details>
-
-
-<details>
-<summary>Participar da votação</summary>
-<br>
-</details>
-
-
-
 <details>
 <summary>Criar Assembleia</summary>
 <br>
@@ -62,6 +47,49 @@
 5. O usuário preenche os documentos e clica no botão "Salvar".
 6. O sistema salva as informações e retorna o usuário à tela de Página Inicial.
 
+</details>
+
+<details>
+<summary>Criar Anotação</summary>
+<br>
+
+* Resumo: Criar um documento do tipo "Anotação" em uma assembleia.
+* Tipo: Concreto
+* Pré-condição: ter executado o CdUCriarAssembleia
+* Ator: primário: Usuário autenticado
+
+### Fluxo Principal
+1. O usuário clica na opção "Criar Anotação", na página da assembleia que desejar;
+2. O sistema exibe os campos para preenchimento, como nome e descrição;
+3. O usuário preenche e aperta em "Ok";
+4. O sistema exibe o espaço para anotações.
+5. O usuário escreve suas anotações e quando desejar finalizar, aperta em "Salvar".
+6. O sistema salva as alterações e redireciona o usuário para a página inicial.
+</details>
+
+
+
+<details>
+<summary>Autenticar-se</summary>
+<br>
+
+* Resumo: Conseguir acesso às funcionalidades de um ator com autenticação através da efetivação de _login_.
+* Tipo: Concreto
+* Ator: primário: Usuário não autenticado
+
+### Fluxo Principal
+1. O usuário acessa a página inicial do sistema;
+2. O sistema exibe todas as funcionalidades: Acompanhe, Acesse e Saiba mais;
+3. O usuário clica na opção "_Acesse_";
+4. O sistema exibe na tela as opções de fazer _login_ ou se cadastrar;
+5. O usuário escolhe fazer _login_, preenchendo os campos disponíveis (login e senha do _Moodle_) e aperta o botão para confirmar as credenciais;
+6. O sistema autentica as credenciais e exibe a página inicial privada de um usuário.
+
+### Fluxo de Exceção
+#### Credenciais erradas (P6)
+1. Ao validar as credenciais inseridas pelo usuário, o sistema verifica que as mesmas não podem ser verificadas através do _token_ do Moodle. O sistema exibe a mensagem XX (Credenciais inválidas) e retorna à tela de fazer _login_ ou cadastro.
+2. O usuário reinsere as credenciais;
+3. Retorna ao passo P6.
 </details>
 
 
@@ -92,31 +120,12 @@
 </details>
 
 <details>
-<summary>Criar Anotação</summary>
+<summary>Enviar comentário</summary>
 <br>
 </details>
 
 
-
 <details>
-<summary>Autenticar-se</summary>
+<summary>Participar da votação</summary>
 <br>
-
-* Resumo: Conseguir acesso às funcionalidades de um ator com autenticação através da efetivação de _login_.
-* Tipo: Concreto
-* Ator: primário: Usuário não autenticado
-
-### Fluxo Principal
-1. O usuário acessa a página inicial do sistema;
-2. O sistema exibe todas as funcionalidades: Acompanhe, Acesse e Saiba mais;
-3. O usuário clica na opção "_Acesse_";
-4. O sistema exibe na tela as opções de fazer _login_ ou se cadastrar;
-5. O usuário escolhe fazer _login_, preenchendo os campos disponíveis (login e senha do _Moodle_) e aperta o botão para confirmar as credenciais;
-6. O sistema autentica as credenciais e exibe a página inicial privada de um usuário.
-
-### Fluxo de Exceção
-#### Credenciais erradas (P6)
-1. Ao validar as credenciais inseridas pelo usuário, o sistema verifica que as mesmas não podem ser verificadas através do _token_ do Moodle. O sistema exibe a mensagem XX (Credenciais inválidas) e retorna à tela de fazer _login_ ou cadastro.
-2. O usuário reinsere as credenciais;
-3. Retorna ao passo P6.
 </details>
