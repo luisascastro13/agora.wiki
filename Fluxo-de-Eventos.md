@@ -48,6 +48,19 @@
 <details>
 <summary>Criar Assembleia</summary>
 <br>
+
+* Resumo: Usuário consegue criar uma assembleia (evento) e documentos referentes.
+* Tipo: Concreto
+* Ator: primário: Usuário autenticado
+
+### Fluxo Principal
+1. Na página inicial, o usuário escolhe a opção "Criar Assembleia", clicando no botão com esse nome;
+2. O sistema exibe uma tela com as opções de documentos que podem ser criados para essa assembleia;
+3. O usuário marca os valores desejados;
+4. O sistema cria a assembleia e os documentos informados e os mostra na tela.
+5. O usuário preenche os documentos e clica no botão "Salvar".
+6. O sistema salva as informações e retorna o usuário à tela de Página Inicial.
+
 </details>
 
 
