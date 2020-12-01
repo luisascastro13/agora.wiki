@@ -1,6 +1,7 @@
 <details>
 <summary>Acompanhar Votação</summary>
 <br>
+
 * Resumo: Qualquer indivíduo que tenha acesso ao site consegue acompanhar uma votação, ou seja, ver gráficos durante a realização da mesma.
 * Tipo: Concreto
 * Ator: primário: Usuário não autenticado
