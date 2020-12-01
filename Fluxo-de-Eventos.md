@@ -87,6 +87,7 @@
 <details>
 <summary>Autenticar-se</summary>
 <br>
+
 * Resumo: Conseguir acesso às funcionalidades de um ator com autenticação através da efetivação de _login_.
 * Tipo: Concreto
 * Ator: primário: Usuário não autenticado
