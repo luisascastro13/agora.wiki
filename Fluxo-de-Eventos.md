@@ -10,7 +10,7 @@
 * Cadastrar Local
 * Criar Núcleo
 * Criar anotação
-* Autenticar-se
+* [Autenticar-se](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#autenticar-se)
 
 
 ## Acompanhar Votação
