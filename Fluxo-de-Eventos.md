@@ -64,19 +64,16 @@
 ### Fluxo Principal
 1. O usuário acessa a página inicial do sistema;
 2. O sistema exibe todas as funcionalidades: Acompanhe, Acesse e Saiba mais;
-3. O usuário clica na opção "Acesse_";
+3. O usuário clica na opção "_Acesse_";
 4. O sistema exibe na tela as opções de fazer _login_ ou se cadastrar;
-5. O usuário escolhe fazer _login_, preenchendo os campos disponíveis e apertando o botão para confirmar o _login_;
+5. O usuário escolhe fazer _login_, preenchendo os campos disponíveis (login e senha do _Moodle_) e aperta o botão para confirmar as credenciais;
 6. O sistema autentica as credenciais e exibe a página inicial privada de um usuário.
 
 ### Fluxo Alternativo
-#### Cadastrar-se (P5)
-1. O usuário escolhe fazer seu cadastro no sistema, preenchendo os campos disponíveis e apertando o botão para confirmar o cadastro, ou se cadastra através do Google;
-2. O sistema exibe a mensagem XX ("Cadastro confirmado.") e direciona o usuário à página inicial privada do mesmo.
 
 ### Fluxo de Exceção
 #### Credenciais erradas (P6)
-1. Ao validar as credenciais inseridas pelo usuário, o sistema verifica que as mesmas não se encontram no banco. O sistema exibe a mensagem XX (Credenciais inválidas) e retorna à tela de fazer _login_ ou cadastro.
+1. Ao validar as credenciais inseridas pelo usuário, o sistema verifica que as mesmas não podem ser verificadas através do _token_ do Moodle. O sistema exibe a mensagem XX (Credenciais inválidas) e retorna à tela de fazer _login_ ou cadastro.
 2. O usuário reinsere as credenciais;
 3. Retorna ao passo P6.
 
