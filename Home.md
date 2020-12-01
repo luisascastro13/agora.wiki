@@ -3,7 +3,7 @@
 **Autor:** Luísa Schmitz de Castro  
 **Orientador:** professor Rafael Coimbra Pinto
 
-_**Ágora**_: Plataforma de Gerenciamento de Assembleias
+_**Ágora**_: Software de Gerenciamento de Assembleias
 
 Links:  
 * [Diagrama Casos de Uso](https://github.com/luisascastro13/agora/wiki/Diagrama-Casos-de-Uso)
