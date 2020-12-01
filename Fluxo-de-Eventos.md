@@ -1,18 +1,3 @@
-# Índice
-
-* [Acompanhar votação](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#1-acompanhar-vota%C3%A7%C3%A3o)
-* [Acompanhar assembleia](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#2-acompanhar-assembleia)
-* Enviar comentário
-* Participar da votação
-* Criar Assembleia
-* Criar Votação
-* Criar Lista de Presença
-* Cadastrar Local
-* Criar Núcleo
-* Criar anotação
-* [Autenticar-se](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#autenticar-se)
-
-
 <details>
 <summary>Acompanhar Votação</summary>
 <br>
