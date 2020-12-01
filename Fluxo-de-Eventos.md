@@ -13,7 +13,9 @@
 * [Autenticar-se](https://github.com/luisascastro13/agora/wiki/Fluxo-de-Eventos#autenticar-se)
 
 
-## Acompanhar Votação
+<details>
+<summary>Acompanhar Votação</summary>
+<br>
 * Resumo: Qualquer indivíduo que tenha acesso ao site consegue acompanhar uma votação, ou seja, ver gráficos durante a realização da mesma.
 * Tipo: Concreto
 * Ator: primário: Usuário não autenticado
@@ -36,27 +38,70 @@
 #### Código errado (P4)
 1. O usuário inseriu o código errado no campo;
 2. O sistema exibe a mensagem 01 e retorna à tela de "Acompanhe".
+</details>
+
+<details>
+<summary>Acompanhar assembleia</summary>
+<br>
+</details>
 
 
-## Acompanhar assembleia
 
-##  Enviar comentário
+<details>
+<summary>Enviar comentário</summary>
+<br>
+</details>
 
-## Participar da votação
 
-## Criar Assembleia
+<details>
+<summary>Participar da votação</summary>
+<br>
+</details>
 
-## Criar Votação
 
-## Criar Lista de Presença
 
-## Cadastrar Local
+<details>
+<summary>Criar Assembleia</summary>
+<br>
+</details>
 
-## Criar Núcleo
 
-## Criar anotação
 
-## Autenticar-se
+<details>
+<summary>Criar Votação</summary>
+<br>
+</details>
+
+
+
+<details>
+<summary>Criar Lista de Presença</summary>
+<br>
+</details>
+
+
+<details>
+<summary>Cadastrar Local</summary>
+<br>
+</details>
+
+
+
+<details>
+<summary>Criar Núcleo</summary>
+<br>
+</details>
+
+<details>
+<summary>Criar Anotação</summary>
+<br>
+</details>
+
+
+
+<details>
+<summary>Autenticar-se</summary>
+<br>
 * Resumo: Conseguir acesso às funcionalidades de um ator com autenticação através da efetivação de _login_.
 * Tipo: Concreto
 * Ator: primário: Usuário não autenticado
@@ -69,11 +114,9 @@
 5. O usuário escolhe fazer _login_, preenchendo os campos disponíveis (login e senha do _Moodle_) e aperta o botão para confirmar as credenciais;
 6. O sistema autentica as credenciais e exibe a página inicial privada de um usuário.
 
-### Fluxo Alternativo
-
 ### Fluxo de Exceção
 #### Credenciais erradas (P6)
 1. Ao validar as credenciais inseridas pelo usuário, o sistema verifica que as mesmas não podem ser verificadas através do _token_ do Moodle. O sistema exibe a mensagem XX (Credenciais inválidas) e retorna à tela de fazer _login_ ou cadastro.
 2. O usuário reinsere as credenciais;
 3. Retorna ao passo P6.
-
+</details>
