@@ -27,11 +27,6 @@
 </details>
 
 <details>
-<summary>Acompanhar assembleia</summary>
-<br>
-</details>
-
-<details>
 <summary>Criar Assembleia</summary>
 <br>
 
@@ -97,6 +92,20 @@
 <details>
 <summary>Criar Votação</summary>
 <br>
+
+* Resumo: Criar um documento do tipo "Votação" em uma assembleia.
+* Tipo: Concreto
+* Pré-condição: ter executado o CdUCriarAssembleia
+* Ator: primário: Usuário autenticado
+
+### Fluxo Principal
+1. O usuário clica na opção "Criar Votação", na página da assembleia que desejar;
+2. O sistema exibe os campos para preenchimento, como nome e descrição;
+3. O usuário preenche e aperta em "Ok";
+4. O sistema exibe o espaço para elaboração da votação. 
+5. O usuário cria perguntas e novos tipos de perguntas, e, quando desejar finalizar, aperta em "Salvar".
+6. O sistema salva as alterações e redireciona o usuário para a página inicial.
+
 </details>
 
 
@@ -104,18 +113,48 @@
 <details>
 <summary>Criar Lista de Presença</summary>
 <br>
+
+* Resumo: Criar um documento do tipo "Lista de Presença" em uma assembleia.
+* Tipo: Concreto
+* Pré-condição: ter executado o CdUCriarAssembleia
+* Ator: primário: Usuário autenticado
+
+### Fluxo Principal
+1. O usuário clica na opção "Criar Lista de Presença", na página da assembleia que desejar;
+2. O sistema exibe os campos para preenchimento, como nome e descrição;
+3. O usuário preenche e aperta em "Ok";
+4. O sistema exibe o espaço para criação da lista. 
+5. O usuário seleciona as pessoas desejadas, ou importa-as de uma lista já existente no sistema, e, quando desejar finalizar, aperta em "Salvar".
+6. O sistema salva as alterações e redireciona o usuário para a página inicial.
+
 </details>
 
 
 <details>
 <summary>Cadastrar Local</summary>
 <br>
+
+* Resumo: Cadastrar um local (físico) para ocorrer uma assembleia.
+* Tipo: Concreto
+* Ator: primário: Usuário autenticado
+
+### Fluxo Principal
+1. Na tela inicial, o usuário seleciona o botão "Cadastrar Local";
+2. O sistema exibe os campos para preenchimento;
+3. O usuário preenche e aperta em "Ok";
+4. O sistema exibe o cadastro feito, salva-o e redireciona o usuário para a página inicial.
+
 </details>
 
 
 
 <details>
 <summary>Criar Núcleo</summary>
+<br>
+</details>
+
+<details>
+<summary>Acompanhar assembleia</summary>
 <br>
 </details>
 
